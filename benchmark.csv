@@ -1,0 +1,31 @@
+algorithm,dataset,size,repeats,median_ms,complexity,measured_growth,expected_growth
+insertion,random,100,5,0.1295,O(n^2),,
+insertion,random,1000,5,9.079792,O(n^2),70.11422393822393,100.0
+insertion,random,10000,5,985.05925,O(n^2),108.48918675670105,100.0
+insertion,sorted,100,5,0.007542,O(n),,
+insertion,sorted,1000,5,0.074042,O(n),9.817289843542826,10.0
+insertion,sorted,10000,5,0.746583,O(n),10.083236541422437,10.0
+insertion,reversed,100,5,0.162417,O(n^2),,
+insertion,reversed,1000,5,17.839417,O(n^2),109.83712911825732,100.0
+insertion,reversed,10000,5,1941.827,O(n^2),108.85036209423211,100.0
+insertion,nearly_sorted,100,5,0.007709,O(n),,
+insertion,nearly_sorted,1000,5,0.075958,O(n),9.853158645738747,10.0
+insertion,nearly_sorted,10000,5,0.795541,O(n),10.473432686484637,10.0
+insertion,duplicates,100,5,0.065875,O(n^2),,
+insertion,duplicates,1000,5,7.146208,O(n^2),108.4813358633776,100.0
+insertion,duplicates,10000,5,771.265833,O(n^2),107.92658609992881,100.0
+merge,random,100,5,0.152458,O(n log n),,
+merge,random,1000,5,1.809292,O(n log n),11.867478256306654,15.000000000000004
+merge,random,10000,5,21.27275,O(n log n),11.757499618635356,13.333333333333332
+merge,sorted,100,5,0.124541,O(n log n),,
+merge,sorted,1000,5,1.443708,O(n log n),11.592230671024,15.000000000000004
+merge,sorted,10000,5,16.37675,O(n log n),11.343533456904028,13.333333333333332
+merge,reversed,100,5,0.124833,O(n log n),,
+merge,reversed,1000,5,1.445416,O(n log n),11.578797273156939,15.000000000000004
+merge,reversed,10000,5,16.673292,O(n log n),11.535289494512305,13.333333333333332
+merge,nearly_sorted,100,5,0.122375,O(n log n),,
+merge,nearly_sorted,1000,5,1.43375,O(n log n),11.716036772216547,15.000000000000004
+merge,nearly_sorted,10000,5,16.459458,O(n log n),11.480005579773323,13.333333333333332
+merge,duplicates,100,5,0.137667,O(n log n),,
+merge,duplicates,1000,5,1.655542,O(n log n),12.025699695642382,15.000000000000004
+merge,duplicates,10000,5,19.251167,O(n log n),11.628316889574531,13.333333333333332
